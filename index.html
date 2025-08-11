@@ -1,0 +1,80 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Business Contact Form with Video and Audio</title>
+</head>
+<body>
+
+    <h1>Contact Form</h1>
+
+    <form action="#" method="post">
+
+        <p>
+            <label for="name">Full Name: *</label><br />
+            <input type="text" id="name" name="name" placeholder="Full name" required autocomplete="name" />
+        </p>
+
+        <p>
+            <label for="email">Email: *</label><br />
+            <input type="email" id="email" name="email" placeholder="email@company.com" required autocomplete="email" />
+        </p>
+
+        <p>
+            <label for="phone">Phone:</label><br />
+            <input type="tel" id="phone" name="phone" placeholder="+258 8XX XXX XXX" pattern="[+0-9\s\-]{9,15}" />
+        </p>
+
+        <p>
+            <label for="company">Company:</label><br />
+            <input type="text" id="company" name="company" placeholder="Company name" autocomplete="organization" />
+        </p>
+
+        <p>
+            <label for="position">Position/Role:</label><br />
+            <input type="text" id="position" name="position" placeholder="Your position" />
+        </p>
+
+        <p>
+            <label for="subject">Subject: *</label><br />
+            <select id="subject" name="subject" required>
+                <option value="">-- Select --</option>
+                <option value="consulting">Consulting</option>
+                <option value="partnership">Partnership</option>
+                <option value="support">Technical Support</option>
+                <option value="other">Other</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="message">Message: *</label><br />
+            <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here" required></textarea>
+        </p>
+
+        <p>
+            <input type="checkbox" id="consent" name="consent" required />
+            <label for="consent">I agree with the privacy policy *</label>
+        </p>
+
+        <p>
+            <button type="submit">Send</button>
+            <button type="reset">Clear</button>
+        </p>
+
+    </form>
+
+    <h2>Company Video</h2>
+    <video controls width="600">
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm" />
+        Your browser does not support HTML5 video.
+    </video>
+
+    <h2>Company Audio</h2>
+    <audio controls>
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg" />
+        Your browser does not support HTML5 audio.
+    </audio>
+
+</body>
+</html>
+
